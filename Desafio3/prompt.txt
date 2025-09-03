@@ -1,0 +1,8 @@
+Gere um console app em C# que implemente um modelo de ReservaHotel, 
+com as propriedades: int QuartoNumero, decimal PrecoPorNoite, int NumeroHospedes,
+com classes que permitam a modificação dos valores destas propriedades.
+O modelo ReservaHotel também deve conter classes que validem as propriedades PreçoPorNoite e NumeroHospedes 
+para que não sejam nulas e/ou negativas.
+Além disso, implemente um método que calcule o custo total da Estadia, levando em conta PrecoPorNoite * NumeroNoites.
+
+O código deve conter comentários descritivos para suas classes.

@@ -1,0 +1,4 @@
+C:\Users\Luiz Ross\Downloads\Downloads\LH\desafio-gft\Desafio2\obj\Debug\net8.0\Desafio2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luiz Ross\Downloads\Downloads\LH\desafio-gft\Desafio2\obj\Debug\net8.0\Desafio2.AssemblyInfoInputs.cache
+C:\Users\Luiz Ross\Downloads\Downloads\LH\desafio-gft\Desafio2\obj\Debug\net8.0\Desafio2.AssemblyInfo.cs
+C:\Users\Luiz Ross\Downloads\Downloads\LH\desafio-gft\Desafio2\obj\Debug\net8.0\Desafio2.csproj.CoreCompileInputs.cache
